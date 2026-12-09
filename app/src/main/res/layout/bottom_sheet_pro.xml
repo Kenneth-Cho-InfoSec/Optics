@@ -3,7 +3,6 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:background="#DD111418"
     android:padding="16dp">
 
     <LinearLayout
@@ -32,7 +31,7 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="MANUAL EXPOSURE"
+                android:text="@string/label_manual_exposure"
                 android:textColor="#99FFFFFF"
                 android:textSize="11sp"
                 android:letterSpacing="0.1" />
@@ -41,7 +40,7 @@
                 android:id="@+id/switchManualMode"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:theme="@style/Widget.ZoomHundred.Switch" />
+                android:theme="@style/Widget.ArcturusOptics.Switch" />
         </LinearLayout>
 
         <!-- ISO row -->
@@ -56,7 +55,7 @@
             <TextView
                 android:layout_width="52dp"
                 android:layout_height="wrap_content"
-                android:text="ISO"
+                android:text="@string/label_iso"
                 android:textColor="#CCFFFFFF"
                 android:textSize="13sp" />
 
@@ -80,7 +79,7 @@
                 android:layout_width="56dp"
                 android:layout_height="wrap_content"
                 android:gravity="end"
-                android:text="ISO 400"
+                android:text="@string/label_iso_400"
                 android:textColor="@android:color/white"
                 android:textSize="13sp"
                 android:textStyle="bold" />
@@ -98,7 +97,7 @@
             <TextView
                 android:layout_width="52dp"
                 android:layout_height="wrap_content"
-                android:text="SS"
+                android:text="@string/label_ss"
                 android:textColor="#CCFFFFFF"
                 android:textSize="13sp" />
 
@@ -122,7 +121,7 @@
                 android:layout_width="56dp"
                 android:layout_height="wrap_content"
                 android:gravity="end"
-                android:text="1/60"
+                android:text="@string/label_1_60"
                 android:textColor="@android:color/white"
                 android:textSize="13sp"
                 android:textStyle="bold" />
@@ -132,7 +131,7 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="WHITE BALANCE"
+            android:text="@string/label_white_balance"
             android:textColor="#99FFFFFF"
             android:textSize="11sp"
             android:letterSpacing="0.1"
@@ -155,7 +154,7 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="OVERLAYS"
+            android:text="@string/label_overlays"
             android:textColor="#99FFFFFF"
             android:textSize="11sp"
             android:letterSpacing="0.1"
@@ -169,18 +168,18 @@
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnFocusPeaking"
-                style="@style/Widget.ZoomHundred.ToggleChip"
-                android:text="Focus Peak" />
+                style="@style/Widget.ArcturusOptics.ToggleChip"
+                android:text="@string/label_focus_peak" />
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnHistogram"
-                style="@style/Widget.ZoomHundred.ToggleChip"
-                android:text="Histogram" />
+                style="@style/Widget.ArcturusOptics.ToggleChip"
+                android:text="@string/label_histogram" />
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnHud"
-                style="@style/Widget.ZoomHundred.ToggleChip"
-                android:text="HUD" />
+                style="@style/Widget.ArcturusOptics.ToggleChip"
+                android:text="@string/label_hud" />
         </LinearLayout>
 
         <!-- Grid mode -->
@@ -192,23 +191,23 @@
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnGridNone"
-                style="@style/Widget.ZoomHundred.ToggleChip"
-                android:text="No Grid" />
+                style="@style/Widget.ArcturusOptics.ToggleChip"
+                android:text="@string/label_no_grid" />
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnGridThirds"
-                style="@style/Widget.ZoomHundred.ToggleChip"
-                android:text="Thirds" />
+                style="@style/Widget.ArcturusOptics.ToggleChip"
+                android:text="@string/label_thirds" />
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnGridSquare"
-                style="@style/Widget.ZoomHundred.ToggleChip"
-                android:text="Square" />
+                style="@style/Widget.ArcturusOptics.ToggleChip"
+                android:text="@string/label_square" />
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnGridDiag"
-                style="@style/Widget.ZoomHundred.ToggleChip"
-                android:text="Diagonal" />
+                style="@style/Widget.ArcturusOptics.ToggleChip"
+                android:text="@string/label_diagonal" />
         </LinearLayout>
 
         <!-- ── ANTI-SHAKE ─────────────────────────────────── -->
@@ -223,7 +222,7 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="ANTI-SHAKE SHUTTER"
+                android:text="@string/label_anti_shake_shutter"
                 android:textColor="#99FFFFFF"
                 android:textSize="11sp"
                 android:letterSpacing="0.1" />
@@ -232,14 +231,14 @@
                 android:id="@+id/switchAntiShake"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:theme="@style/Widget.ZoomHundred.Switch" />
+                android:theme="@style/Widget.ArcturusOptics.Switch" />
         </LinearLayout>
 
         <!-- ── OUTPUT FORMAT ─────────────────────────────── -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="OUTPUT FORMAT"
+            android:text="@string/label_output_format"
             android:textColor="#99FFFFFF"
             android:textSize="11sp"
             android:letterSpacing="0.1"
@@ -253,13 +252,13 @@
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnFmtJpeg"
-                style="@style/Widget.ZoomHundred.ToggleChip"
-                android:text="JPEG" />
+                style="@style/Widget.ArcturusOptics.ToggleChip"
+                android:text="@string/label_jpeg" />
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnFmtWebp"
-                style="@style/Widget.ZoomHundred.ToggleChip"
-                android:text="WebP" />
+                style="@style/Widget.ArcturusOptics.ToggleChip"
+                android:text="@string/label_webp" />
         </LinearLayout>
 
         <LinearLayout
@@ -273,7 +272,7 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="Strip GPS from EXIF"
+                android:text="@string/label_strip_gps_from_exif"
                 android:textColor="#CCFFFFFF"
                 android:textSize="14sp" />
 
@@ -281,7 +280,7 @@
                 android:id="@+id/switchStripGps"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:theme="@style/Widget.ZoomHundred.Switch" />
+                android:theme="@style/Widget.ArcturusOptics.Switch" />
         </LinearLayout>
 
         <!-- ── NIGHT UI ───────────────────────────────────── -->
@@ -296,7 +295,7 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="NIGHT UI (red tint)"
+                android:text="@string/label_night_ui_red_tint"
                 android:textColor="#99FFFFFF"
                 android:textSize="11sp"
                 android:letterSpacing="0.1" />
@@ -305,7 +304,7 @@
                 android:id="@+id/switchNightUi"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:theme="@style/Widget.ZoomHundred.Switch" />
+                android:theme="@style/Widget.ArcturusOptics.Switch" />
         </LinearLayout>
 
         <TextView
@@ -313,7 +312,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
             android:layout_marginBottom="8dp"
-            android:text="CAPTURE PROCESSING"
+            android:text="@string/label_capture_processing"
             android:textColor="#99FFFFFF"
             android:textSize="11sp"
             android:letterSpacing="0.1" />
@@ -329,7 +328,7 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="Shutter sound"
+                android:text="@string/label_shutter_sound"
                 android:textColor="#CCFFFFFF"
                 android:textSize="14sp" />
 
@@ -337,7 +336,7 @@
                 android:id="@+id/switchShutterSound"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:theme="@style/Widget.ZoomHundred.Switch" />
+                android:theme="@style/Widget.ArcturusOptics.Switch" />
         </LinearLayout>
 
         <LinearLayout
@@ -351,7 +350,7 @@
             <TextView
                 android:layout_width="64dp"
                 android:layout_height="wrap_content"
-                android:text="Volume"
+                android:text="@string/label_volume"
                 android:textColor="#CCFFFFFF"
                 android:textSize="13sp" />
 
@@ -375,7 +374,7 @@
                 android:layout_width="44dp"
                 android:layout_height="wrap_content"
                 android:gravity="end"
-                android:text="80"
+                android:text="@string/label_80"
                 android:textColor="@android:color/white"
                 android:textSize="13sp"
                 android:textStyle="bold" />
@@ -392,7 +391,7 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="30x+ local enhance"
+                android:text="@string/label_30x_local_enhance"
                 android:textColor="#CCFFFFFF"
                 android:textSize="14sp" />
 
@@ -400,7 +399,7 @@
                 android:id="@+id/switchZoomPostProcess"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:theme="@style/Widget.ZoomHundred.Switch" />
+                android:theme="@style/Widget.ArcturusOptics.Switch" />
         </LinearLayout>
 
         <LinearLayout
@@ -414,7 +413,7 @@
             <TextView
                 android:layout_width="64dp"
                 android:layout_height="wrap_content"
-                android:text="Strength"
+                android:text="@string/label_strength"
                 android:textColor="#CCFFFFFF"
                 android:textSize="13sp" />
 
@@ -438,10 +437,54 @@
                 android:layout_width="44dp"
                 android:layout_height="wrap_content"
                 android:gravity="end"
-                android:text="55"
+                android:text="@string/label_55"
                 android:textColor="@android:color/white"
                 android:textSize="13sp"
                 android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/label_save_both_versions"
+                android:textColor="#CCFFFFFF"
+                android:textSize="14sp" />
+
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/switchSaveBoth"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:theme="@style/Widget.ArcturusOptics.Switch" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/label_watermark_upscaled"
+                android:textColor="#CCFFFFFF"
+                android:textSize="14sp" />
+
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/switchWatermark"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:theme="@style/Widget.ArcturusOptics.Switch" />
         </LinearLayout>
 
     </LinearLayout>

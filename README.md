@@ -1,4 +1,4 @@
-# Open 100x
+# Arcturus Optics
 
 [![Android CI](https://github.com/Kenneth-Cho-InfoSec/Open100x/actions/workflows/android-ci.yml/badge.svg)](https://github.com/Kenneth-Cho-InfoSec/Open100x/actions/workflows/android-ci.yml)
 ![Platform](https://img.shields.io/badge/platform-Android-green)
@@ -6,18 +6,18 @@
 ![License](https://img.shields.io/badge/license-MIT-informational)
 
 <p align="center">
-  <img src="docs/open100x-icon.png" alt="Open 100x app icon" width="220">
+  <img src="docs/arcturus-optics-icon.png" alt="Arcturus Optics app icon" width="220">
 </p>
 
-Open 100x is an Android camera app built to give more phones access to extreme 100x zoom-style shooting, even when the stock camera app does not expose that kind of range.
+Arcturus Optics is an Android camera app built to give more phones access to extreme 100x zoom-style shooting, even when the stock camera app does not expose that kind of range.
 
-The goal is not just to add a bigger zoom slider. Open 100x is meant to be an open extreme-zoom tool with local image enhancement, pro-style controls, stability feedback, and traditional image processing designed specifically for the messy reality of long-range mobile zoom.
+The goal is not just to add a bigger zoom slider. Arcturus Optics is meant to be an open extreme-zoom tool with local image enhancement, pro-style controls, stability feedback, and local image processing designed specifically for the messy reality of long-range mobile zoom.
 
 ## Case Study
 
 **Problem:** Many Android devices hide or limit extreme zoom controls in their stock camera apps, and cloud-enhanced photo tools create avoidable privacy tradeoffs.
 
-**Approach:** Open 100x combines native camera zoom, digital crop, stability feedback, capture controls, and local post-processing into a dedicated Android camera workflow.
+**Approach:** Arcturus Optics combines native camera zoom, digital crop, stability feedback, capture controls, and local post-processing into a dedicated Android camera workflow.
 
 **Result:** The project shows Kotlin Android camera engineering with a privacy-first media pipeline that keeps image capture and enhancement on device.
 
@@ -26,12 +26,12 @@ The goal is not just to add a bigger zoom slider. Open 100x is meant to be an op
 - Unlocks up to 100x zoom through native camera zoom plus digital crop.
 - Adds controls and feedback designed for high zoom, including stability status, histogram tools, grid modes, zoom presets, flashlight support, and crop nudging.
 - Includes local post-processing for extreme zoom captures.
-- Uses traditional, non-AI image processing only.
+- Uses local image processing only, including an on-device AI super-resolution model (Real-ESRGAN x4 via LiteRT) for crops beyond the native zoom cap.
 - Runs fully on-device with no cloud processing and no external APIs.
 
 ## Local Upscaling And Denoising
 
-Open 100x includes a local post-processing path for zoomed images. The purpose is to push open, traditional image-processing techniques that can make extreme phone zoom more usable.
+Arcturus Optics includes a local post-processing path for zoomed images. The purpose is to push open image-processing techniques that can make extreme phone zoom more usable.
 
 The enhancement pipeline may include:
 
@@ -41,7 +41,7 @@ The enhancement pipeline may include:
 - Contrast and detail recovery
 - Local upscaling suitable for high-zoom crops
 
-These algorithms are implemented locally in the app and are designed to improve noisy, soft, high-magnification phone images without AI/ML inference.
+These algorithms are implemented locally in the app and are designed to improve noisy, soft, high-magnification phone images. Digital-zoom crops beyond the native cap are upscaled on-device with the Real-ESRGAN x4 model (litert-community/real-esrgan-x4v3-litert, BSD-3) instead of plain bitmap stretching, falling back to bitmap scaling when a GPU/NPU is unavailable.
 
 ## Architecture Snapshot
 
@@ -63,14 +63,13 @@ Near-term roadmap:
 
 The current beta APK is available from the GitHub release page:
 
-[Download Open 100x Beta APK](https://github.com/Kenneth-Cho-InfoSec/Open100x/releases/download/v0.1.0-beta/Open100x-beta.apk)
+[Download Arcturus Optics Beta APK](https://github.com/Kenneth-Cho-InfoSec/Open100x/releases/download/v0.1.0-beta/Open100x-beta.apk)
 
 ## Current Beta Notes
 
-- Android app package: `com.example.zoomhundred`
+- Android app package: `com.arctutus.optics`
 - Release asset: `Open100x-beta.apk`
-- Pixel devices are locked to portrait mode for stability.
-- Samsung and other non-Pixel devices keep landscape/orientation behavior enabled.
+- Portrait and landscape orientation are supported on all devices (no orientation lock).
 - Processing is local only; no cloud or external API is used.
 - This is a beta build, so device behavior may vary.
 

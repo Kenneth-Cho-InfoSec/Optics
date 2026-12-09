@@ -5,28 +5,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#111014">
     <link rel="icon" type="image/png" href="assets/favicon.png">
-<meta name="description" content="Open100x is an Android still camera that pairs supported camera zoom with digital crop to frame still photos at scales up to 100× on compatible devices.">
-    <title>Open100x — Android long-range still camera</title>
+<meta name="description" content="Arcturus Optics is an Android still camera that pairs supported camera zoom with digital crop to frame still photos at scales up to 100× on compatible devices.">
+    <title>ArcturusOptics — Android long-range still camera</title>
     <link rel="stylesheet" href="assets/site.css">
     <script>document.documentElement.classList.add('js')</script>
   <link rel="canonical" href="https://kenneth-cho-infosec.github.io/Open100x/">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Open100x">
-    <meta property="og:title" content="Open100x — Android long-range still camera">
-<meta property="og:description" content="Open100x is an Android still camera that pairs supported camera zoom with digital crop to frame still photos at scales up to 100× on compatible devices.">
+    <meta property="og:site_name" content="ArcturusOptics">
+    <meta property="og:title" content="ArcturusOptics — Android long-range still camera">
+<meta property="og:description" content="Arcturus Optics is an Android still camera that pairs supported camera zoom with digital crop to frame still photos at scales up to 100× on compatible devices.">
     <meta property="og:url" content="https://kenneth-cho-infosec.github.io/Open100x/">
     <meta property="og:image" content="https://kenneth-cho-infosec.github.io/Open100x/assets/open100x-lighthouse-jpg.jpg">
-    <meta property="og:image:alt" content="Illustrative lighthouse image used to demonstrate crop framing; not an Open100x capture.">
+    <meta property="og:image:alt" content="Illustrative lighthouse image used to demonstrate crop framing; not an Arcturus Optics capture.">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Open100x — Android long-range still camera">
-    <meta name="twitter:description" content="Open100x is an Android still camera that pairs supported camera zoom with digital crop to frame still photos at scales up to 100× on compatible devices.">
+    <meta name="twitter:title" content="ArcturusOptics — Android long-range still camera">
+    <meta name="twitter:description" content="Arcturus Optics is an Android still camera that pairs supported camera zoom with digital crop to frame still photos at scales up to 100× on compatible devices.">
     <meta name="twitter:image" content="https://kenneth-cho-infosec.github.io/Open100x/assets/open100x-lighthouse-jpg.jpg">
-    <meta name="twitter:image:alt" content="Illustrative lighthouse image used to demonstrate crop framing; not an Open100x capture.">
+    <meta name="twitter:image:alt" content="Illustrative lighthouse image used to demonstrate crop framing; not an Arcturus Optics capture.">
     <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  "name": "Open100x",
-  "description": "Open100x is an Android still camera that pairs supported camera zoom with digital crop to frame still photos at scales up to 100× on compatible devices.",
+  "name": "Arcturus Optics",
+  "description": "Arcturus Optics is an Android still camera that pairs supported camera zoom with digital crop to frame still photos at scales up to 100× on compatible devices.",
   "url": "https://kenneth-cho-infosec.github.io/Open100x/",
   "codeRepository": "https://github.com/Kenneth-Cho-InfoSec/Open100x",
   "applicationCategory": "PhotographyApplication",
@@ -66,7 +66,7 @@
 
       <main class="copy-column" id="main">
         <header class="site-header">
-          <a class="wordmark" href="#top" aria-label="Open100x home">Open<span>100</span>x</a>
+          <a class="wordmark" href="#top" aria-label="ArcturusOptics home">Arcturus Optics</a>
           <nav aria-label="Main navigation">
             <a href="#features">Features</a>
             <a href="#tutorial">Tutorial</a>
@@ -78,7 +78,7 @@
 
         <section class="hero section" id="top" aria-labelledby="hero-title" data-scene="hero">
           <h1 id="hero-title">A still camera<br>for long range</h1>
-          <p class="hero__lead">For Android still photos, Open100x pairs available camera zoom with digital crop for framing up to 100×.</p>
+          <p class="hero__lead">For Android still photos, ArcturusOptics pairs available camera zoom with digital crop for framing up to 100×.</p>
           <div class="hero__actions">
             <a class="button button--primary" href="https://github.com/Kenneth-Cho-InfoSec/Open100x/releases/latest">Download the APK</a>
             <a class="text-link" href="#docs">Read documentation</a>
@@ -89,7 +89,7 @@
 
         <section class="section feature-section" id="features" aria-labelledby="features-title" data-scene="features">
           <h2 id="features-title">A longer reach, made in software</h2>
-          <p>The repository describes stock camera apps that hide or limit extreme zoom controls. Open100x gives Android still photographers a native-zoom-plus-crop workflow with on-device image processing.</p>
+          <p>The repository describes stock camera apps that hide or limit extreme zoom controls. ArcturusOptics gives Android still photographers a native-zoom-plus-crop workflow with on-device image processing.</p>
           <p>It uses the camera’s available native range first, then applies digital crop toward a requested scale up to 100×. The native maximum depends on the phone and selected lens.</p>
           <div class="feature-copy">
             <article class="feature-item">
@@ -106,29 +106,29 @@
             </article>
             <article class="feature-item">
               <h3>Capture stays on the phone</h3>
-              <p>The checked-in manifest requests camera access and does not declare internet access. Optional resize-based smoothing and detail sharpening run locally before the image is saved.</p>
+              <p>The checked-in manifest requests camera access and does not declare internet access. Optional local post-processing runs before the image is saved, and crops beyond the native zoom cap are upscaled on-device by a local AI model (Real-ESRGAN x4 via LiteRT).</p>
             </article>
           </div>
           <p class="source-note">The browser viewfinder at left demonstrates image cropping only. It does not connect to a phone camera, reproduce the app interface or predict final detail.</p>
           <figure class="sample-scene">
             <img src="assets/coast-scene-and-hornby-lighthouse-8029083577.webp" alt="Archival black-and-white photograph of Hornby Lighthouse on a rocky Sydney coast." width="1024" height="770" loading="lazy" decoding="async">
-            <figcaption>Hornby Lighthouse, an archival example scene. It was not captured by Open100x.</figcaption>
+            <figcaption>Hornby Lighthouse, an archival example scene. It was not captured by ArcturusOptics.</figcaption>
           </figure>
         </section>
 
         <section class="section process-section" id="how-it-works" aria-labelledby="process-title" data-scene="workflow">
           <h2 id="process-title">How the image moves</h2>
           <p>The app uses CameraX for preview, still capture and frame analysis. Camera2Interop passes supported camera options through the selected camera pipeline.</p>
-          <ol class="flow-diagram" aria-label="Open100x camera and image data flow">
+          <ol class="flow-diagram" aria-label="ArcturusOptics camera and image data flow">
             <li><strong>CameraX pipeline</strong><span>Preview, still capture and low-resolution frame analysis.</span></li>
             <li><strong>Native zoom plus crop</strong><span>Camera2Interop passes supported options; digital crop covers the requested remainder. <a href="https://developer.android.com/reference/androidx/camera/core/ZoomState">CameraX reports a maximum based on device capability.</a></span></li>
             <li><strong>Settled capture</strong><span>Motion readings can delay high-zoom capture until the frame steadies or times out.</span></li>
-            <li><strong>Local processing and save</strong><span>Optional post-processing runs before MediaStore writes JPEG or WEBP to Pictures/Open100x.</span></li>
+            <li><strong>Local processing and save</strong><span>Optional post-processing runs before MediaStore writes JPEG or WEBP to Pictures/ArcturusOptics.</span></li>
           </ol>
           <p class="source-note">Source paths: <code>MainActivity</code>, <code>ProCameraController</code>, <code>AntiShakeController</code>, <code>ExtremeZoomPostProcessor</code>, and the app manifest.</p>
           <figure class="sample-scene sample-scene--wide">
             <img src="assets/landscape-valley-with-mountain-in-distance.webp" alt="A watercolor landscape with a broad valley and distant mountain range." width="1920" height="1114" loading="lazy" decoding="async">
-            <figcaption>William Collins’s distant landscape. Example image only; not an Open100x capture.</figcaption>
+            <figcaption>William Collins’s distant landscape. Example image only; not an Arcturus Optics capture.</figcaption>
           </figure>
         </section>
 
@@ -137,10 +137,10 @@
           <p>Use the latest release on an Android 10+ phone with a camera. Lens range, manual settings and stabilization depend on the device.</p>
           <ol class="tutorial-list">
             <li><strong>Install the current release.</strong> Open <a href="https://github.com/Kenneth-Cho-InfoSec/Open100x/releases/latest">Latest releases</a>, download the APK, and install it. Android may ask you to allow the app you used to download the file to install apps.</li>
-            <li><strong>Allow camera access.</strong> Open Open100x and grant its camera permission when Android asks. The inspected manifest declares the camera permission only.</li>
+            <li><strong>Allow camera access.</strong> Open ArcturusOptics and grant its camera permission when Android asks. The inspected manifest declares the camera permission only.</li>
             <li><strong>Set the frame.</strong> Choose a zoom preset or move the zoom control. Start lower, then raise the scale until the subject fits the viewfinder.</li>
             <li><strong>Hold and capture.</strong> At higher zoom, brace the phone and watch the steadiness indicator. Use the shutter; if settling is enabled, the app may wait briefly before capture.</li>
-            <li><strong>Find the image.</strong> Open your gallery or file browser and look under <code>Pictures/Open100x</code>. The selected output format is JPEG or WEBP.</li>
+            <li><strong>Find the image.</strong> Open your gallery or file browser and look under <code>Pictures/ArcturusOptics</code>. The selected output format is JPEG or WEBP.</li>
           </ol>
           <div class="note-block">
             <h3>If the result looks different from the preview</h3>
@@ -154,7 +154,7 @@
 
         <section class="section docs-section" id="docs" aria-labelledby="docs-title">
           <h2 id="docs-title">Build and inspect</h2>
-          <p>Open100x is an Android application written in Kotlin. The checked-in project targets Android API 35, supports API 29 and later, and uses Kotlin/JVM 17 with CameraX 1.4.1.</p>
+          <p>ArcturusOptics is an Android application written in Kotlin. The checked-in project targets Android API 37, supports API 29 and later, and uses Kotlin/JVM 17 with CameraX 1.7.0.</p>
 
           <h3>Build from source</h3>
           <p>With a JDK and Android SDK configured, build the debug app from the repository root:</p>
@@ -174,7 +174,7 @@
           <ul class="reading-list">
             <li><strong>Zoom stops below 100×:</strong> the value is a requested hybrid framing target, not optical magnification. Camera support and selected lens affect the native portion; the remaining crop is digital.</li>
             <li><strong>Manual controls are unavailable:</strong> the app queries each camera’s capabilities. Switch lenses or use the controls the device reports.</li>
-            <li><strong>No image appears:</strong> check camera permission, finish the capture, then look in <code>Pictures/Open100x</code>. Check free storage and report reproducible issues on GitHub.</li>
+            <li><strong>No image appears:</strong> check camera permission, finish the capture, then look in <code>Pictures/ArcturusOptics</code>. Check free storage and report reproducible issues on GitHub.</li>
             <li><strong>Build fails:</strong> confirm JDK 17 and Android SDK configuration, accept required SDK licenses, then review the Gradle output.</li>
           </ul>
           <p>For development, start with the source and <a href="https://github.com/Kenneth-Cho-InfoSec/Open100x/issues">issue tracker</a>. No separate contribution guide was present at the repository root when this site was prepared.</p>
@@ -194,7 +194,7 @@
           </details>
           <details>
             <summary>Enhancement is local image processing</summary>
-            <p>The post-processor applies resize-based smoothing and contrast or detail sharpening, with optional upscaling capped at 24 megapixels. It is not an AI reconstruction model.</p>
+            <p>The post-processor applies resize-based smoothing and contrast or detail sharpening, with optional upscaling capped at 24 megapixels. Crops beyond the native zoom cap are upscaled on-device with a local AI model (Real-ESRGAN x4, LiteRT); this invents plausible detail rather than recovering captured detail.</p>
           </details>
           <details>
             <summary>The inspected workflow is still photography</summary>
@@ -210,7 +210,7 @@
               <thead><tr><th scope="col">Project</th><th scope="col">What its published docs describe</th><th scope="col">Best fit</th><th scope="col">Distribution and license</th></tr></thead>
               <tbody>
                 <tr>
-                  <th scope="row"><a href="https://github.com/Kenneth-Cho-InfoSec/Open100x">Open100x</a></th>
+                  <th scope="row"><a href="https://github.com/Kenneth-Cho-InfoSec/Open100x">ArcturusOptics</a></th>
                   <td>Android still capture using the available native zoom with digital crop to a requested scale up to 100×; device-aware controls and local processing.</td>
                   <td>Trying a dedicated high-zoom still-camera workflow on supported Android hardware.</td>
                   <td>Manual APK install from GitHub releases; Android 10+; MIT.</td>
@@ -236,7 +236,7 @@
             <li><a href="https://grapheneos.org/usage#camera">GrapheneOS camera guide</a></li>
             <li><a href="https://grapheneos.org/camera-privacy-policy">GrapheneOS Camera privacy policy</a></li>
           </ul>
-          <p>Open100x publishes Kotlin source and issues, with no external API or plugin system documented in the inspected repository. Its APK updates come from GitHub releases. Open Camera offers Play and F-Droid distribution; GrapheneOS Camera fits the GrapheneOS camera workflow. For broader photo and video controls, Open Camera is a better fit. For GrapheneOS’s privacy-focused general camera, choose GrapheneOS Camera. Choose Open100x to explore high-zoom still framing and its digital-crop tradeoffs. Check each project’s latest releases and issue activity when maintenance cadence matters to your choice.</p>
+          <p>ArcturusOptics publishes Kotlin source and issues, with no external API or plugin system documented in the inspected repository. Its APK updates come from GitHub releases. Open Camera offers Play and F-Droid distribution; GrapheneOS Camera fits the GrapheneOS camera workflow. For broader photo and video controls, Open Camera is a better fit. For GrapheneOS’s privacy-focused general camera, choose GrapheneOS Camera. Choose ArcturusOptics to explore high-zoom still framing and its digital-crop tradeoffs. Check each project’s latest releases and issue activity when maintenance cadence matters to your choice.</p>
         </section>
 
         <section class="section faq-section" id="faq" aria-labelledby="faq-title">
@@ -244,10 +244,10 @@
           <div class="faq-copy">
             <p><strong>Does 100× mean optical zoom?</strong> No. It is a requested hybrid framing scale that combines available native zoom with a digital crop.</p>
             <p><strong>Will every phone reach the same result?</strong> No. Camera hardware and selected lens determine native zoom, focus and available controls; digital crop cannot add captured detail.</p>
-            <p><strong>Does Open100x record video?</strong> This site documents the still-capture flow in the inspected source. It does not claim video support.</p>
-            <p><strong>Where do captures go?</strong> The app writes to Android MediaStore under <code>Pictures/Open100x</code> in JPEG or WEBP format.</p>
+            <p><strong>Does ArcturusOptics record video?</strong> This site documents the still-capture flow in the inspected source. It does not claim video support.</p>
+            <p><strong>Where do captures go?</strong> The app writes to Android MediaStore under <code>Pictures/ArcturusOptics</code> in JPEG or WEBP format.</p>
             <p><strong>Does it need an account or server?</strong> The checked-in manifest declares camera access and no internet permission; no remote service is documented in the inspected capture workflow.</p>
-            <p><strong>What does post-processing do?</strong> It applies local resize-based smoothing and sharpening, with optional upscaling capped at 24 megapixels. It does not use AI reconstruction.</p>
+            <p><strong>What does post-processing do?</strong> It applies local resize-based smoothing and sharpening, with optional upscaling capped at 24 megapixels. Beyond the native zoom cap it uses a local AI upscaler (Real-ESRGAN x4 via LiteRT), which invents plausible detail and is not a measurement of the scene.</p>
             <p><strong>Which Android version is required?</strong> Android 10 / API 29 or later, according to the app’s minimum SDK.</p>
             <p><strong>Where can I report an issue?</strong> Use the <a href="https://github.com/Kenneth-Cho-InfoSec/Open100x/issues">GitHub issue tracker</a> and include the Android version and camera or lens involved.</p>
           </div>
@@ -266,7 +266,7 @@
         </section>
 
         <footer class="site-footer">
-          <span>Open100x · Android camera</span>
+          <span>ArcturusOptics · Android camera</span>
           <span class="footer-links"><a href="#top">Top</a><a href="#docs">Docs</a><a href="#community">GitHub</a></span>
           <span class="art-credit">Pictures: <a href="https://commons.wikimedia.org/wiki/File:Joseph_Wright_of_Derby_(1734-1797)_-_A_Moonlight_with_a_Lighthouse,_Coast_of_Tuscany_-_N05882_-_National_Gallery.jpg">“A Moonlight with a Lighthouse, Coast of Tuscany”</a> by Joseph Wright of Derby, public domain; <a href="https://commons.wikimedia.org/wiki/File:Coast_Scene_and_Hornby_Lighthouse_(8029083577).jpg">“Coast Scene and Hornby Lighthouse”</a>, Powerhouse Museum, public domain; <a href="https://commons.wikimedia.org/wiki/File:William_Collins_-_Landscape,_Valley_with_Mountain_in_Distance_-_B1977.14.4970_-_Yale_Center_for_British_Art.jpg">“Landscape: Valley with Mountain in Distance”</a> by William Collins, CC0; <a href="https://commons.wikimedia.org/wiki/File:Group_of_twelve_palm_trees_lined_across_the_horizon_in_the_Colorado_Desert,_northeast_of_Palm_Springs_near_Indio,_ca.1904_(CHS-2285).jpg">Colorado Desert palm trees, circa 1904</a>, public domain. Via Wikimedia Commons; see the <a href="assets/credits.json">full picture credits</a>.</span>
         </footer>

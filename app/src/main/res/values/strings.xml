@@ -1,14 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Open 100x</string>
+    <string name="app_name">Arcturus Optics</string>
     <string name="capture">Capture</string>
-    <string name="capture_hold_still">Hold Still</string>
-    <string name="capture_waiting">Settling</string>
     <string name="stability_stable">Stable</string>
     <string name="stability_settling">Settling</string>
     <string name="stability_shake">Shake</string>
     <string name="switch_lens">Lens</string>
-    <string name="reset_zoom">Reset</string>
     <string name="flash_off">Flash</string>
     <string name="flash_on">Flash On</string>
     <string name="lock_zoom">Lock</string>
@@ -28,8 +25,6 @@
     <string name="capture_waiting_for_stillness">Waiting for a still 100x frame.</string>
     <string name="capture_cancelled">Settled capture cancelled.</string>
     <string name="zoom_ratio_label">%1$.1fx</string>
-    <string name="zoom_detail_hybrid">Native %1$.1fx</string>
-    <string name="zoom_detail_native">Native %1$.1fx</string>
     <string name="lens_telephoto">Telephoto</string>
     <string name="lens_wide">Wide</string>
     <string name="lens_front">Selfie</string>
@@ -51,17 +46,56 @@
     <string name="zoom_unlocked">Zoom unlocked</string>
     <string name="anti_shake_ready">READY</string>
     <string name="anti_shake_wait">WAIT</string>
-    <string name="app_info_title">Open 100x</string>
+    <string name="app_info_title">Arcturus Optics</string>
     <string name="info">Info</string>
-    <string name="app_info_version">Version 1.0</string>
-    <string name="app_info_body">Open 100x is a camera app focused on extreme 100x hybrid zoom, fast capture controls, pro overlays, histogram monitoring, anti-shake support, and playful camera experiments.</string>
+    <string name="app_info_version">Version 1.0.1</string>
+    <string name="app_info_body">Arcturus Optics is a camera app focused on extreme 100x hybrid zoom, fast capture controls, pro overlays, histogram monitoring, anti-shake support, and playful camera experiments.</string>
     <string name="app_info_github_label">Developer GitHub</string>
     <string name="github_profile_url">https://github.com/Kenneth-Cho-InfoSec</string>
     <string name="close">Close</string>
     <string name="gesture_hints">Zoom wheel</string>
     <string name="gesture_hint_body">Swipe the 100.0x wheel left or right for precise zoom.\nLong-press the wheel to open zoom controls.\nTap preview to lock a target.</string>
-    <string name="tools_drawer_open">Tools open</string>
-    <string name="tools_drawer_closed">Tools closed</string>
     <string name="zoom_menu_hint">Zoom controls</string>
     <string name="resize_bar">Resize / precise zoom</string>
+
+    <!-- Static UI labels (non-translatable) -->
+    <string name="label_pro" translatable="false">PRO</string>
+    <string name="label_x" translatable="false">?</string>
+    <string name="label_iso" translatable="false">ISO</string>
+    <string name="label_yes" translatable="false">Yes</string>
+    <string name="label_ss" translatable="false">SS</string>
+    <string name="label_auto" translatable="false">Auto</string>
+    <string name="label_stable" translatable="false">Stable</string>
+    <string name="label_wait" translatable="false">WAIT</string>
+    <string name="label_manual_exposure" translatable="false">MANUAL EXPOSURE</string>
+    <string name="label_iso_400" translatable="false">ISO 400</string>
+    <string name="label_1_60" translatable="false">1/60</string>
+    <string name="label_white_balance" translatable="false">WHITE BALANCE</string>
+    <string name="label_overlays" translatable="false">OVERLAYS</string>
+    <string name="label_focus_peak" translatable="false">Focus Peak</string>
+    <string name="label_histogram" translatable="false">Histogram</string>
+    <string name="label_hud" translatable="false">HUD</string>
+    <string name="label_no_grid" translatable="false">No Grid</string>
+    <string name="label_thirds" translatable="false">Thirds</string>
+    <string name="label_square" translatable="false">Square</string>
+    <string name="label_diagonal" translatable="false">Diagonal</string>
+    <string name="label_anti_shake_shutter" translatable="false">ANTI-SHAKE SHUTTER</string>
+    <string name="label_output_format" translatable="false">OUTPUT FORMAT</string>
+    <string name="label_jpeg" translatable="false">JPEG</string>
+    <string name="label_webp" translatable="false">WebP</string>
+    <string name="label_strip_gps_from_exif" translatable="false">Strip GPS from EXIF</string>
+    <string name="label_night_ui_red_tint" translatable="false">NIGHT UI (red tint)</string>
+    <string name="label_capture_processing" translatable="false">CAPTURE PROCESSING</string>
+    <string name="label_shutter_sound" translatable="false">Shutter sound</string>
+    <string name="label_volume" translatable="false">Volume</string>
+    <string name="label_80" translatable="false">80</string>
+    <string name="label_30x_local_enhance" translatable="false">30x+ local enhance</string>
+    <string name="label_strength" translatable="false">Strength</string>
+    <string name="label_55" translatable="false">55</string>
+    <string name="iso_value">ISO %d</string>
+    <string name="label_save_both_versions">Save original + AI-upscaled copies</string>
+    <string name="label_watermark_upscaled">Watermark AI-upscaled copy</string>
+    <string name="watermark_upscaled_text">Upscaled by Arcturus Optics</string>
+    <string name="ai_processing_title">AI upscaling photo…</string>
+    <string name="ai_processing_percent" translatable="false">%1$d%%</string>
 </resources>

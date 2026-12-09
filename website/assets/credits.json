@@ -22,7 +22,7 @@
   "saved": "2026-10-31T00:11:45.692Z"
  },
  {
-  "file": "website/assets/coast-scene-and-hornby-lighthouse-8029083577.jpg",
+  "file": "website/assets/coast-scene-and-hornby-lighthouse-8029083577.webp",
   "media": "image",
   "ref": "commons:51421459",
   "title": "Coast Scene and Hornby Lighthouse (8029083577)",
@@ -38,13 +38,13 @@
   "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Coast_Scene_and_Hornby_Lighthouse_%288029083577%29.jpg",
   "width": 1024,
   "height": 770,
-  "bytes": 288203,
+  "bytes": 79088,
   "credit": "\"Coast Scene and Hornby Lighthouse (8029083577)\" by Powerhouse Museum from Sydney, Australia, public domain, via Wikimedia Commons",
   "notes": [],
   "saved": "2026-10-31T00:18:40.550Z"
  },
  {
-  "file": "website/assets/landscape-valley-with-mountain-in-distance.jpg",
+  "file": "website/assets/landscape-valley-with-mountain-in-distance.webp",
   "media": "image",
   "ref": "commons:113201769",
   "title": "Landscape: Valley with Mountain in Distance",
@@ -60,17 +60,17 @@
   "image": "https://upload.wikimedia.org/wikipedia/commons/4/43/William_Collins_-_Landscape%2C_Valley_with_Mountain_in_Distance_-_B1977.14.4970_-_Yale_Center_for_British_Art.jpg",
   "width": 1920,
   "height": 1114,
-  "bytes": 425229,
+  "bytes": 342248,
   "credit": "\"Landscape: Valley with Mountain in Distance\" by William Collins, CC0, via Wikimedia Commons",
   "notes": [],
   "saved": "2026-10-31T00:18:41.152Z"
  },
  {
-  "file": "website/assets/group-of-twelve-palm-trees-lined-across.jpg",
+  "file": "website/assets/group-of-twelve-palm-trees-lined-across.webp",
   "media": "image",
   "ref": "commons:30853077",
   "title": "Group of twelve palm trees lined across the horizon in the Colorado Desert, northeast of Palm Springs near Indio, ca.1904 (CHS-2285)",
-  "creator": "Unknown author Unknown author",
+  "creator": "Unknown author",
   "creatorUrl": null,
   "date": "circa 1904",
   "license": "public domain",
@@ -82,8 +82,8 @@
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Group_of_twelve_palm_trees_lined_across_the_horizon_in_the_Colorado_Desert%2C_northeast_of_Palm_Springs_near_Indio%2C_ca.1904_%28CHS-2285%29.jpg/1920px-Group_of_twelve_palm_trees_lined_across_the_horizon_in_the_Colorado_Desert%2C_northeast_of_Palm_Springs_near_Indio%2C_ca.1904_%28CHS-2285%29.jpg",
   "width": 1920,
   "height": 1524,
-  "bytes": 704540,
-  "credit": "\"Group of twelve palm trees lined across the horizon in the Colorado Desert, northeast of…\", public domain, via Wikimedia Commons",
+  "bytes": 363716,
+  "credit": "\"Group of twelve palm trees lined across the horizon in the Colorado Desert, northeast of\u2026\", public domain, via Wikimedia Commons",
   "notes": [],
   "saved": "2026-10-31T00:18:49.083Z"
  }

@@ -1,4 +1,14 @@
+// LiteRT 2.4.x is compiled with newer Kotlin metadata than AGP's built-in
+// KGP; raise KGP via buildscript classpath (AGP 9 way).
+buildscript {
+    dependencies {
+        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:2.5.0")
+    }
+}
+
 plugins {
-    id("com.android.application") version "8.5.2" apply false
-    id("org.jetbrains.kotlin.android") version "1.9.24" apply false
+    // Latest stable. (9.6.0-alpha08 was tried for the setVisible deprecation
+    // warnings, but that alpha itself reintroduces them plus manifest
+    // merger warnings; 9.5.3 is clean.)
+    id("com.android.application") version "9.5.3" apply false
 }

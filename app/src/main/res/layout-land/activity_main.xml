@@ -2,10 +2,8 @@
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/rootLayout"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/camera_surface"
     tools:context=".MainActivity">
 
     <androidx.camera.view.PreviewView
@@ -20,7 +18,7 @@
         app:layout_constraintTop_toTopOf="parent"
         app:scaleType="fillCenter" />
 
-    <com.example.zoomhundred.overlay.GridOverlayView
+    <com.arctutus.optics.overlay.GridOverlayView
         android:id="@+id/gridOverlay"
         android:layout_width="0dp"
         android:layout_height="0dp"
@@ -31,7 +29,7 @@
         app:layout_constraintStart_toStartOf="@id/previewView"
         app:layout_constraintTop_toTopOf="@id/previewView" />
 
-    <com.example.zoomhundred.overlay.HeatHazeView
+    <com.arctutus.optics.overlay.HeatHazeView
         android:id="@+id/heatHazeView"
         android:layout_width="0dp"
         android:layout_height="0dp"
@@ -43,7 +41,7 @@
         app:layout_constraintStart_toStartOf="@id/previewView"
         app:layout_constraintTop_toTopOf="@id/previewView" />
 
-    <com.example.zoomhundred.overlay.ExtremeZoomOverlayView
+    <com.arctutus.optics.overlay.ExtremeZoomOverlayView
         android:id="@+id/extremeOverlay"
         android:layout_width="0dp"
         android:layout_height="0dp"
@@ -204,7 +202,7 @@
                 android:layout_marginStart="8dp"
                 android:background="@drawable/pill_background"
                 android:gravity="center"
-                android:text="Stable"
+                android:text="@string/label_stable"
                 android:textColor="@color/violet_primary"
                 android:textSize="12sp"
                 android:textStyle="bold" />
@@ -219,7 +217,7 @@
                 android:paddingTop="5dp"
                 android:paddingEnd="10dp"
                 android:paddingBottom="5dp"
-                android:text="PRO"
+                android:text="@string/label_pro"
                 android:textColor="@color/violet_primary"
                 android:textSize="11sp"
                 android:textStyle="bold"
@@ -238,13 +236,13 @@
                 android:clickable="true"
                 android:focusable="true"
                 android:gravity="center"
-                android:text="?"
+                android:text="@string/label_x"
                 android:textColor="@android:color/white"
                 android:textSize="17sp"
                 android:textStyle="bold" />
         </LinearLayout>
 
-        <TextView
+        <com.arctutus.optics.overlay.ZoomValueTextView
             android:id="@+id/zoomValueText"
             android:layout_width="150dp"
             android:layout_height="52dp"
@@ -260,7 +258,7 @@
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintTop_toBottomOf="@id/topPanel" />
 
-        <com.example.zoomhundred.overlay.HistogramView
+        <com.arctutus.optics.overlay.HistogramView
             android:id="@+id/histogramView"
             android:layout_width="142dp"
             android:layout_height="46dp"
@@ -285,16 +283,15 @@
 
             <LinearLayout
                 android:layout_width="match_parent"
-                android:layout_height="0dp"
-                android:layout_weight="1"
-                android:gravity="center_vertical"
+                android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
                 android:orientation="horizontal">
 
                 <TextView
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:text="ISO"
+                    android:text="@string/label_iso"
                     android:textColor="@android:color/white"
                     android:textSize="11sp"
                     android:textStyle="bold" />
@@ -303,8 +300,8 @@
                     android:id="@+id/hudIso"
                     android:layout_width="36dp"
                     android:layout_height="wrap_content"
-                    android:gravity="end"
-                    android:text="Yes"
+                            android:gravity="end"
+                    android:text="@string/label_yes"
                     android:textColor="@color/violet_primary"
                     android:textSize="11sp"
                     android:textStyle="bold" />
@@ -312,16 +309,15 @@
 
             <LinearLayout
                 android:layout_width="match_parent"
-                android:layout_height="0dp"
-                android:layout_weight="1"
-                android:gravity="center_vertical"
+                android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
                 android:orientation="horizontal">
 
                 <TextView
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:text="SS"
+                    android:text="@string/label_ss"
                     android:textColor="@android:color/white"
                     android:textSize="11sp"
                     android:textStyle="bold" />
@@ -330,8 +326,8 @@
                     android:id="@+id/hudShutter"
                     android:layout_width="36dp"
                     android:layout_height="wrap_content"
-                    android:gravity="end"
-                    android:text="Yes"
+                            android:gravity="end"
+                    android:text="@string/label_yes"
                     android:textColor="@color/violet_primary"
                     android:textSize="11sp"
                     android:textStyle="bold" />
@@ -339,16 +335,15 @@
 
             <LinearLayout
                 android:layout_width="match_parent"
-                android:layout_height="0dp"
-                android:layout_weight="1"
-                android:gravity="center_vertical"
+                android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
                 android:orientation="horizontal">
 
                 <TextView
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:text="Auto"
+                    android:text="@string/label_auto"
                     android:textColor="@android:color/white"
                     android:textSize="11sp"
                     android:textStyle="bold" />
@@ -357,8 +352,8 @@
                     android:id="@+id/hudWb"
                     android:layout_width="36dp"
                     android:layout_height="wrap_content"
-                    android:gravity="end"
-                    android:text="Yes"
+                            android:gravity="end"
+                    android:text="@string/label_yes"
                     android:textColor="@color/violet_primary"
                     android:textSize="11sp"
                     android:textStyle="bold" />
@@ -367,7 +362,7 @@
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/captureButton"
-            style="@style/Widget.ZoomHundred.ShutterButton"
+            style="@style/Widget.ArcturusOptics.ShutterButton"
             android:layout_width="92dp"
             android:layout_height="92dp"
             android:contentDescription="@string/capture"
@@ -448,7 +443,7 @@
 
                     <com.google.android.material.button.MaterialButton
                         android:id="@+id/switchLensButton"
-                        style="@style/Widget.ZoomHundred.ControlButton"
+                        style="@style/Widget.ArcturusOptics.ControlButton"
                         android:layout_width="0dp"
                         android:layout_height="44dp"
                         android:layout_weight="1"
@@ -456,7 +451,7 @@
 
                     <com.google.android.material.button.MaterialButton
                         android:id="@+id/resetZoomButton"
-                        style="@style/Widget.ZoomHundred.ControlButton"
+                        style="@style/Widget.ArcturusOptics.ControlButton"
                         android:layout_width="0dp"
                         android:layout_height="44dp"
                         android:layout_marginStart="8dp"
@@ -473,7 +468,7 @@
 
                     <com.google.android.material.button.MaterialButton
                         android:id="@+id/lockZoomButton"
-                        style="@style/Widget.ZoomHundred.ControlButton"
+                        style="@style/Widget.ArcturusOptics.ControlButton"
                         android:layout_width="0dp"
                         android:layout_height="40dp"
                         android:layout_weight="1"
@@ -481,7 +476,7 @@
 
                     <com.google.android.material.button.MaterialButton
                         android:id="@+id/flashlightButton"
-                        style="@style/Widget.ZoomHundred.ControlButton"
+                        style="@style/Widget.ArcturusOptics.ControlButton"
                         android:layout_width="0dp"
                         android:layout_height="40dp"
                         android:layout_marginStart="6dp"
@@ -490,7 +485,7 @@
 
                     <com.google.android.material.button.MaterialButton
                         android:id="@+id/proSettingsButton"
-                        style="@style/Widget.ZoomHundred.ProButton"
+                        style="@style/Widget.ArcturusOptics.ProButton"
                         android:layout_width="0dp"
                         android:layout_height="40dp"
                         android:layout_marginStart="6dp"
@@ -499,7 +494,7 @@
 
                     <com.google.android.material.button.MaterialButton
                         android:id="@+id/gridButton"
-                        style="@style/Widget.ZoomHundred.ControlButton"
+                        style="@style/Widget.ArcturusOptics.ControlButton"
                         android:layout_width="0dp"
                         android:layout_height="40dp"
                         android:layout_marginStart="6dp"
@@ -531,7 +526,7 @@
                     android:orientation="horizontal"
                     android:visibility="gone">
 
-                    <com.example.zoomhundred.overlay.ShakeMeterView
+                    <com.arctutus.optics.overlay.ShakeMeterView
                         android:id="@+id/shakeMeter"
                         android:layout_width="0dp"
                         android:layout_height="8dp"
@@ -541,8 +536,8 @@
                         android:id="@+id/shakeMeterLabel"
                         android:layout_width="52dp"
                         android:layout_height="wrap_content"
-                        android:gravity="end"
-                        android:text="WAIT"
+                            android:gravity="end"
+                        android:text="@string/label_wait"
                         android:textColor="#CCFFFFFF"
                         android:textSize="11sp" />
                 </LinearLayout>

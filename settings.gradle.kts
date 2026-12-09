@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Zoom Hundred Camera"
+rootProject.name = "Arcturus Optics"
 include(":app")

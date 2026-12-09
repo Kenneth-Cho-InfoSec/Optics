@@ -3,12 +3,11 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/camera_surface"
     android:fillViewport="true">
 
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
+        android:layout_height="wrap_content"
         android:orientation="vertical"
         android:padding="24dp">
 
@@ -67,7 +66,7 @@
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/closeButton"
-            style="@style/Widget.ZoomHundred.ControlButton"
+            style="@style/Widget.ArcturusOptics.ControlButton"
             android:layout_width="match_parent"
             android:layout_height="52dp"
             android:layout_marginTop="28dp"
