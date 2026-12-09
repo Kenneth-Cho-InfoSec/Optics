@@ -48,7 +48,7 @@
     <string name="anti_shake_wait">WAIT</string>
     <string name="app_info_title">Arcturus Optics</string>
     <string name="info">Info</string>
-    <string name="app_info_version">Version 1.0.1</string>
+    <string name="app_info_version">Version 2.0.0</string>
     <string name="app_info_body">Arcturus Optics is a camera app focused on extreme 100x hybrid zoom, fast capture controls, pro overlays, histogram monitoring, anti-shake support, and playful camera experiments.</string>
     <string name="app_info_github_label">Developer GitHub</string>
     <string name="github_profile_url">https://github.com/Kenneth-Cho-InfoSec</string>

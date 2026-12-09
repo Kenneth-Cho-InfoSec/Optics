@@ -96,9 +96,9 @@ publish that. Never commit `keystore.properties`, keystores,
 
 ## Current status
 
-- Version **1.0.1** (versionCode 2), package `com.arctutus.optics`
-- Previous beta APK (under the old Open100x name):
-  [Download beta](https://github.com/Kenneth-Cho-InfoSec/Open100x/releases/download/v0.1.0-beta/Open100x-beta.apk)
+- Version **2.0.0** (versionCode 3), package `com.arctutus.optics`
+- Current release APK:
+  [Download Arcturus Optics 2.0.0](https://github.com/Kenneth-Cho-InfoSec/Optics/releases/download/v2.0.0/ArcturusOptics-v2.0.0.apk)
 - Portrait and landscape supported; device behavior varies by camera stack.
 
 ## Project layout
