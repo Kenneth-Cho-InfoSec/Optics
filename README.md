@@ -9,80 +9,116 @@
   <img src="docs/arcturus-optics-icon.png" alt="Arcturus Optics app icon" width="220">
 </p>
 
-Arcturus Optics is an Android camera app built to give more phones access to extreme 100x zoom-style shooting, even when the stock camera app does not expose that kind of range.
+Arcturus Optics (formerly Open100x) is an Android camera app for extreme
+long-range zoom (up to a unified **100x**) with on-device AI upscaling,
+pro controls, and a privacy-first pipeline: **no internet permission, no
+cloud, everything runs on the phone.**
 
-The goal is not just to add a bigger zoom slider. Arcturus Optics is meant to be an open extreme-zoom tool with local image enhancement, pro-style controls, stability feedback, and local image processing designed specifically for the messy reality of long-range mobile zoom.
+> Note: the GitHub repository is still named `Open100x`; the app itself has
+> been renamed to Arcturus Optics. Links below keep working under the old
+> repository name until it is renamed on GitHub.
 
-## Case Study
+## Features
 
-**Problem:** Many Android devices hide or limit extreme zoom controls in their stock camera apps, and cloud-enhanced photo tools create avoidable privacy tradeoffs.
+- **Unified zoom scale (1x-100x)**: zoom labels always mean the same
+  framing on every lens and device: 1x is the main/default camera, 100x is
+  the maximum. Internally the absolute zoom is converted per lens with
+  CameraX's `intrinsicZoomRatio` (telephoto ~5x, ultrawide ~0.5x).
+- **Hybrid zoom pipeline**: native lens zoom, then digital crop, then:
+  1. classical (non-AI) thresholded unsharp pre-sharpening of the crop,
+  2. on-device AI super-resolution (Real-ESRGAN x4 via LiteRT, GPU/NPU with
+     CPU fallback; a second pass when the needed enlargement exceeds 4x),
+  3. optional local enhancement (contrast/detail, from 5x),
+  4. optional watermark on the upscaled copy.
+- **Save both versions (default on)**: every digital-zoom capture writes
+  two files to `Pictures/ArcturusOptics`: the AI-upscaled full-size photo,
+  and the plain native-resolution crop (`_digital` suffix, untouched by
+  AI, sharpening, or watermark).
+- **Watermark (default on)**: "Upscaled by Arcturus Optics" is stamped on
+  the AI copy only; both behaviours are toggles in Pro settings.
+- **From 5x up**: AI upscaling and local enhancement engage from 5x
+  absolute zoom, not only at extreme zoom.
+- **AI progress popup**: a determinate progress dialog (by tile count)
+  shows while the model runs.
+- **Relaxed stability gates**: shorter settle delays, a wider gyro
+  tolerance, and an 80 ms stability window, so captures don't stall.
+- Pro controls: manual ISO/shutter, white balance, histogram, grid modes,
+  focus peaking toggle, anti-shake gate, flashlight, crop nudging,
+  JPEG/WebP output, GPS stripping, night UI.
 
-**Approach:** Arcturus Optics combines native camera zoom, digital crop, stability feedback, capture controls, and local post-processing into a dedicated Android camera workflow.
+## Honest limitations
 
-**Result:** The project shows Kotlin Android camera engineering with a privacy-first media pipeline that keeps image capture and enhancement on device.
+AI upscaling **invents plausible detail: it does not recover information
+that was never captured.** Labels are unified, physics is not: at 100x on
+phones whose native zoom caps low, the real crop may be only a few hundred
+pixels across before enlargement. That's why the untouched native-resolution
+copy is saved alongside by default.
 
-## What It Does
+## Privacy
 
-- Unlocks up to 100x zoom through native camera zoom plus digital crop.
-- Adds controls and feedback designed for high zoom, including stability status, histogram tools, grid modes, zoom presets, flashlight support, and crop nudging.
-- Includes local post-processing for extreme zoom captures.
-- Uses local image processing only, including an on-device AI super-resolution model (Real-ESRGAN x4 via LiteRT) for crops beyond the native zoom cap.
-- Runs fully on-device with no cloud processing and no external APIs.
+- Only permission requested: `CAMERA`. No `INTERNET` permission.
+- No cloud processing, no external APIs, no analytics.
+- Backup and device transfer are disabled in the manifest.
 
-## Local Upscaling And Denoising
+## Requirements
 
-Arcturus Optics includes a local post-processing path for zoomed images. The purpose is to push open image-processing techniques that can make extreme phone zoom more usable.
+- Android 10 / API 29 or later
+- JDK 17+
+- Android SDK platform 37 + build-tools 37
+- NDK `29.0.14206865` (pinned in `app/build.gradle.kts` so the native
+  strip tool is found)
 
-The enhancement pipeline may include:
-
-- Denoising
-- Smoothing
-- Sharpening
-- Contrast and detail recovery
-- Local upscaling suitable for high-zoom crops
-
-These algorithms are implemented locally in the app and are designed to improve noisy, soft, high-magnification phone images. Digital-zoom crops beyond the native cap are upscaled on-device with the Real-ESRGAN x4 model (litert-community/real-esrgan-x4v3-litert, BSD-3) instead of plain bitmap stretching, falling back to bitmap scaling when a GPU/NPU is unavailable.
-
-## Architecture Snapshot
-
-- Camera capture and preview are built around Android camera APIs and a Kotlin app shell.
-- Zoom presets, crop nudging, stability feedback, and histogram-style controls support long-range framing.
-- Enhancement work stays local to the device; there are no cloud APIs or external processing services.
-
-## Status and Roadmap
-
-Current status: beta Android camera app.
-
-Near-term roadmap:
-
-- Improve device-specific zoom behavior across Pixel, Samsung, and other Android camera stacks.
-- Add more sample captures and UI screenshots to document real-world zoom quality.
-- Continue refining local denoise, sharpening, contrast, and crop-upscale behavior.
-
-## Beta Release
-
-The current beta APK is available from the GitHub release page:
-
-[Download Arcturus Optics Beta APK](https://github.com/Kenneth-Cho-InfoSec/Open100x/releases/download/v0.1.0-beta/Open100x-beta.apk)
-
-## Current Beta Notes
-
-- Android app package: `com.arctutus.optics`
-- Release asset: `Open100x-beta.apk`
-- Portrait and landscape orientation are supported on all devices (no orientation lock).
-- Processing is local only; no cloud or external API is used.
-- This is a beta build, so device behavior may vary.
+```bash
+sdkmanager "platforms;android-37.0" "build-tools;37.0.0" "ndk;29.0.14206865"
+```
 
 ## Build
 
-```powershell
-.\gradlew.bat assembleRelease
+```bash
+./gradlew assembleDebug       # app/build/outputs/apk/debug/app-debug.apk
+./gradlew assembleRelease     # signed only if keystore.properties exists (see below)
+./gradlew connectedDebugAndroidTest   # AiUpscalerTest (needs a device/emulator)
 ```
 
-The generated APK is written to:
+Release signing is opt-in via a gitignored `keystore.properties` in the
+repo root:
 
-```text
-app/build/outputs/apk/release/app-release.apk
+```properties
+storeFile=/path/to/release.keystore
+storePassword=...
+keyAlias=...
+keyPassword=...
 ```
 
-Do not commit local signing keys, `keystore.properties`, `local.properties`, Gradle caches, or generated build output.
+Without it, `assembleRelease` produces an **unsigned** APK. Do not
+publish that. Never commit `keystore.properties`, keystores,
+`local.properties`, or build output (all covered by `.gitignore`).
+
+## Current status
+
+- Version **1.0.1** (versionCode 2), package `com.arctutus.optics`
+- Previous beta APK (under the old Open100x name):
+  [Download beta](https://github.com/Kenneth-Cho-InfoSec/Open100x/releases/download/v0.1.0-beta/Open100x-beta.apk)
+- Portrait and landscape supported; device behavior varies by camera stack.
+
+## Project layout
+
+- `app/src/main/java/com/arctutus/optics/MainActivity.kt`: camera binding,
+  unified zoom pipeline, capture save flow
+- `.../imaging/AiUpscaler.kt`: LiteRT Real-ESRGAN tiling (128px tiles,
+  two-pass when needed), non-AI unsharp pre-sharpen
+- `.../imaging/ExtremeZoomPostProcessor.kt`: optional local enhancement
+- `.../imaging/ExifUtils.kt`: EXIF orientation/metadata helpers
+- `.../model/ProSettings.kt`: persisted settings (save-both and watermark
+  default on)
+- `.../ui/ProSettingsSheet.kt`: Pro settings bottom sheet
+
+## Credits
+
+- AI upscaling model: [`litert-community/real-esrgan-x4v3-litert`](https://huggingface.co/litert-community/real-esrgan-x4v3-litert)
+  (Real-ESRGAN `realesr-general-x4v3`, BSD-3-Clause), bundled as
+  `app/src/main/assets/realesr_general_x4v3.tflite`.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
