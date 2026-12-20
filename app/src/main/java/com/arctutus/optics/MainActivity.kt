@@ -222,10 +222,13 @@ class MainActivity : AppCompatActivity() {
     }
 
     private val permissionLauncher = registerForActivityResult(
-        ActivityResultContracts.RequestPermission()
-    ) { granted ->
-        if (granted) startCamera()
-        else { Toast.makeText(this, R.string.permission_required, Toast.LENGTH_LONG).show(); finish() }
+        ActivityResultContracts.RequestMultiplePermissions()
+    ) { grants ->
+        if (grants.values.all { it }) startCamera()
+        else {
+            Toast.makeText(this, R.string.permission_required, Toast.LENGTH_LONG).show()
+            finish()
+        }
     }
 
     // ── Lifecycle ─────────────────────────────────────────────────────────────
@@ -920,9 +923,17 @@ class MainActivity : AppCompatActivity() {
     // ── Camera startup ────────────────────────────────────────────────────────
 
     private fun ensurePermissionAndStart() {
-        if (ContextCompat.checkSelfPermission(this, Manifest.permission.CAMERA) ==
-            PackageManager.PERMISSION_GRANTED) startCamera()
-        else permissionLauncher.launch(Manifest.permission.CAMERA)
+        val requiredPermissions = buildList {
+            add(Manifest.permission.CAMERA)
+            if (Build.VERSION.SDK_INT <= Build.VERSION_CODES.P) {
+                add(Manifest.permission.WRITE_EXTERNAL_STORAGE)
+            }
+        }
+        val missingPermissions = requiredPermissions.filter {
+            ContextCompat.checkSelfPermission(this, it) != PackageManager.PERMISSION_GRANTED
+        }
+        if (missingPermissions.isEmpty()) startCamera()
+        else permissionLauncher.launch(missingPermissions.toTypedArray())
     }
 
     private fun startCamera() {
@@ -1610,7 +1621,9 @@ class MainActivity : AppCompatActivity() {
         val values = ContentValues().apply {
             put(MediaStore.Images.Media.DISPLAY_NAME, name)
             put(MediaStore.Images.Media.MIME_TYPE, mime)
-            put(MediaStore.Images.Media.RELATIVE_PATH, "Pictures/ArcturusOptics")
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+                put(MediaStore.Images.Media.RELATIVE_PATH, "Pictures/ArcturusOptics")
+            }
         }
         return ImageCapture.OutputFileOptions.Builder(
             contentResolver, MediaStore.Images.Media.EXTERNAL_CONTENT_URI, values
@@ -1842,7 +1855,9 @@ class MainActivity : AppCompatActivity() {
         val values = ContentValues().apply {
             put(MediaStore.Images.Media.DISPLAY_NAME, name)
             put(MediaStore.Images.Media.MIME_TYPE, mime)
-            put(MediaStore.Images.Media.RELATIVE_PATH, "Pictures/ArcturusOptics")
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+                put(MediaStore.Images.Media.RELATIVE_PATH, "Pictures/ArcturusOptics")
+            }
         }
         return contentResolver.insert(MediaStore.Images.Media.EXTERNAL_CONTENT_URI, values)
     }
