@@ -19,7 +19,7 @@ android {
 
     defaultConfig {
         applicationId = "com.arctutus.optics"
-        minSdk = 29
+        minSdk = 28
         targetSdk = 37
         versionCode = 3
         versionName = "2.0.0"

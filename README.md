@@ -56,13 +56,14 @@ copy is saved alongside by default.
 
 ## Privacy
 
-- Only permission requested: `CAMERA`. No `INTERNET` permission.
+- Permissions: `CAMERA`, plus `WRITE_EXTERNAL_STORAGE` on Android 9 only
+  for saving photos. No `INTERNET` permission.
 - No cloud processing, no external APIs, no analytics.
 - Backup and device transfer are disabled in the manifest.
 
 ## Requirements
 
-- Android 10 / API 29 or later
+- Android 9 / API 28 or later
 - JDK 17+
 - Android SDK platform 37 + build-tools 37
 - NDK `29.0.14206865` (pinned in `app/build.gradle.kts` so the native
