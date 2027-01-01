@@ -1,21 +1,245 @@
-MIT License
+# Arcturus Public License
 
-Copyright (c) 2026 Kenneth Cho
+**Version 1.0 (`ArcPL-1.0`)**
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+### Acceptance
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+By exercising any rights granted under this License (including copying, modifying, or Distributing a Covered Module), You accept and agree to be bound by the terms of this License. If You do not agree to these terms, You have no right to use, modify, or Distribute the Covered Module.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+### 1. Definitions
+
+**1.1. "Affiliate"** means any entity that directly or indirectly controls, is controlled by, or is under common control with a party, where "control" means ownership of more than fifty percent (50%) of the voting stock or equivalent voting interest, or the legal power to direct the management of that entity.
+
+**1.2. "Contribution"** means:
+
+* (a) in the case of the Initial Developer, all code, documentation, and other works made available under this License by the Initial Developer at any time (whether in the initial release or in subsequent releases); and
+
+* (b) in the case of each subsequent Contributor, any Modifications or additions to a Covered Module that are either intentionally submitted for inclusion in a Covered Module or Distributed by that Contributor (including in an independent fork).
+
+**1.3. "Contributor"** means the Initial Developer and any other individual or legal entity that creates or contributes a Modification or addition to a Covered Module under this License. For the avoidance of doubt, an entity that merely mirrors, hosts, or Distributes an unmodified Covered Module is not a Contributor.
+
+**1.4. "Covered Module"** means:
+
+* (a) the Source Code Form and Executable Form of the software originally made available under this License by the Initial Developer. Each manifest that declares a package (such as `cremona.toml`, `Cargo.toml`, or `package.json`) marks a separate Covered Module, containing the files in its directory that do not belong to a more deeply nested package. Files in the original Distribution that belong to no package form one further module. These boundaries are fixed when the software is first Distributed, and a manifest added later does not move code out of an existing module;
+
+* (b) any Modifications to that software; and
+
+* (c) any file into which a substantial part of a Covered Module has been copied or adapted (excluding purely interface declarations, function signatures, type definitions, or FFI headers copied solely to interoperate with a Covered Module), and any file that intentionally patches, hooks, or modifies symbols explicitly marked as private or internal (or bypasses language-level access controls) to alter or extend the Covered Module's behavior, excluding standard debugging, profiling, tracing, or observability tools. Other files in the same component are not affected by this clause. **Third-party code** (meaning code from an independent project that was neither written for nor adapted from the Covered Module, including vendored third-party libraries) remains under its own license, except for any substantial part of a Covered Module copied into it.
+
+**1.5. "Database Rights"** means any *sui generis* database rights under the UK Copyright and Rights in Databases Regulations 1997, the EU Database Directive (96/9/EC), or equivalent laws worldwide.
+
+**1.6. "Distribute"** means to make a Covered Module available to any third party, whether for a fee or free of charge, in Source Code Form or Executable Form.
+
+**1.7. "Executable Form"** means any form of the work other than Source Code Form, including compiled binaries, bytecode, WebAssembly, or minified bundles.
+
+**1.8. "Initial Developer"** means the individual or legal entity that first makes a Covered Module available under this License.
+
+**1.9. "Larger Work"** means a work that combines a Covered Module (or portions thereof) with one or more Separate Modules.
+
+**1.10. "Modifications"** means any addition to, deletion from, or change to the substance or structure of a Covered Module.
+
+**1.11. "Patent Claims"** means any patent claim(s), now owned or hereafter acquired, including without limitation method, process, and apparatus claims, in any patent licensable by a Contributor.
+
+**1.12. "Secondary License"** means the GNU General Public License, Version 2.0 or any later version; the GNU Lesser General Public License, Version 2.1 or any later version; or the GNU Affero General Public License, Version 3.0 or any later version, including any applicable official exceptions (such as the Classpath Exception).
+
+**1.13. "Separate Module"** means any independent software component, application, library, plugin, browser extension, theme, or service that:
+
+* (a) resides outside the boundary defined in Section 1.4(a) (or is third-party code as defined in Section 1.4(c) governed by its own separate license);
+
+* (b) does not incorporate a substantial part of a Covered Module (other than purely interface declarations, function signatures, type definitions, or FFI headers copied solely for interoperability); and
+
+* (c) communicates with the Covered Module solely via documented public application programming interfaces (APIs), foreign function interfaces (FFIs), inter-process communication (IPC), network protocols, or standard system calls (and not by intentionally patching, hooking, or modifying symbols explicitly marked as private or internal, or bypassing language-level access controls, to alter or extend the Covered Module's behavior, other than for standard debugging, profiling, tracing, or observability).
+
+**1.14. "Source Code Form"** means the preferred form of the work for making modifications to it, including build scripts, interface definition files, and associated documentation source.
+
+**1.15. "You"** means an individual or legal entity exercising rights under this License.
+
+### 2. Grant of Rights
+
+**2.1. Direct, Perpetual, and Irrevocable Grant.** Subject to the terms of this License (and termination solely under Section 4), each Contributor hereby grants You a worldwide, royalty-free, non-exclusive, **perpetual, and irrevocable** license directly from that Contributor (and not as a sublicense from any intermediary):
+
+* (a) **Copyright & Database Rights:** under copyright and Database Rights in their Contributions, to use, reproduce, display, perform, modify, and Distribute the Covered Module in Source Code Form and Executable Form; and
+
+* (b) **Patent Rights:** under Patent Claims owned or licensable by the Contributor that are necessarily infringed by their Contribution alone or by combination of their Contribution with the Covered Module to which it was added, to make, have made, use, sell, offer for sale, import, and otherwise transfer the Covered Module.
+
+**2.2. Moral Rights (Documentation & Assets).** To the maximum extent permitted by applicable law (including Chapter IV of the UK Copyright, Designs and Patents Act 1988), each Contributor waives and covenants not to assert any moral rights (including rights of paternity and integrity) in their Contributions, including documentation and non-code assets, to the extent necessary to allow exercise of the rights granted in Section 2.1.
+
+**2.3. Inbound Equals Outbound & Developer Certificate of Origin.** Unless explicitly stated otherwise in writing, any Contribution intentionally submitted by You for inclusion in a Covered Module shall be licensed under the terms of this License, without any additional terms or conditions. By submitting or Distributing a Contribution, You represent that You created the Contribution (or have the legal right and authority, including any required employer permission, to submit and license it under this License).
+
+**2.4. No Implied Rights.** Except as expressly stated in this License, no other rights are granted. Nothing in this License grants any right to use the trade names, registered trademarks, unregistered trademarks, service marks, logos, or goodwill of any Contributor (including rights enforceable under the English law of passing off).
+
+### 3. Responsibilities & Module-Level Copyleft
+
+**3.1. Distribution of Source Code & Notice Preservation.** All Distribution of a Covered Module in Source Code Form, including any Modifications You create, must be under the terms of this License. You must:
+
+* (a) inform recipients that the Source Code Form is governed by this License and include a copy of this License; and
+
+* (b) retain all existing copyright, patent, trademark, attribution, and license notices in the Source Code Form (except notices that do not pertain to any part of the Covered Module as You Distribute it).
+
+**3.2. Distribution of Executable Form.** If You Distribute a Covered Module in Executable Form:
+
+* (a) You must **both** make the Source Code Form of that Covered Module (including all Modifications) available under this License for at least **three (3) years** at no more than a reasonable distribution cost (or free of charge via a public network server), **and** provide a clear written notice with the Executable Form explaining how recipients can obtain it; and
+
+* (b) You may Distribute the Executable Form under this License or under different terms, provided that such terms do not attempt to limit or alter the recipient's rights in the Source Code Form.
+
+**3.3. Larger Works & Separate Modules.** You may create and Distribute a Larger Work combining a Covered Module with Separate Modules under any license terms of Your choice (including proprietary terms), provided that You comply with Sections 3.1 and 3.2 for the Covered Module itself. Separate Modules are not subject to the copyleft obligations of this License.
+
+**3.4. Compatibility with Secondary Licenses (Opt-Out Default).** Unless the Covered Module explicitly invokes the "Incompatible With Secondary Licenses" notice set out in **Exhibit B** (or attaches **Exhibit D**), if You combine a Covered Module with code governed by a Secondary License to create a Larger Work, You may additionally Distribute the Covered Module under the terms of that Secondary License, provided that:
+
+* (a) the Covered Module is also made available under this License; and
+
+* (b) recipients are informed of how to obtain the Covered Module under this License.
+
+**3.5. Anti-Misrepresentation & Branding.** If You Distribute a Modified version of a Covered Module, You must:
+
+* (a) clearly mark the Modifications as changed and include the date of change; and
+
+* (b) remove any Contributor trademarks, logos, or product branding and rename binaries where necessary so that Your Modified version is not misrepresented as an official release of the original Contributor.
+
+**3.6. Hosted Services & Internal Use.** Purely internal use of a Covered Module, or making its functionality available over a network (including as a hosted or Software-as-a-Service offering) without Distributing the Covered Module in Source Code Form or Executable Form, does not trigger the Distribution obligations of Sections 3.1 or 3.2.
+
+### 4. Termination & Cure Period
+
+**4.1. Breach and Cure.** Your rights under this License terminate automatically if You fail to comply with any of its terms. However, if You cure Your breach within **thirty (30) days** of becoming aware of it (or receiving written notice of it), Your rights are reinstated:
+
+* (a) provisionally, unless and until a Contributor explicitly and finally terminates Your license; and
+
+* (b) permanently, if this is Your first breach of this License with respect to that Contributor and You cure it within the 30-day period.
+
+**4.2. Defensive Patent Termination.** If You, any of Your Affiliates, or any entity acting at Your direction initiates patent litigation against any entity alleging that a Covered Module directly or contributorily infringes any patent (excluding a defensive counterclaim or cross-claim brought in response to patent litigation initiated against You), then any **patent licenses** granted to You under Section 2.1(b) for that Covered Module shall terminate as of the date such litigation is filed. Your copyright licenses under Section 2.1(a) remain unaffected.
+
+**4.3. Survival.** Termination of Your rights under this Section 4 does not terminate the licenses of downstream recipients who received the Covered Module from You and remain in full compliance.
+
+### 5. Disclaimer of Warranty
+
+**5.1.** THE COVERED MODULE IS PROVIDED ON AN **"AS IS"** AND **"AS AVAILABLE"** BASIS.
+
+**5.2.** EXCEPT FOR THE REPRESENTATION OF AUTHORITY IN SECTION 2.3, AND TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, ALL CONTRIBUTORS DISCLAIM ALL WARRANTIES, CONDITIONS, REPRESENTATIONS, AND OTHER TERMS OF ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY, INCLUDING, WITHOUT LIMITATION, IMPLIED TERMS OF:
+
+* (a) SATISFACTORY QUALITY OR MERCHANTABILITY;
+
+* (b) FITNESS FOR A PARTICULAR PURPOSE;
+
+* (c) TITLE OR QUIET ENJOYMENT; AND
+
+* (d) NON-INFRINGEMENT OF THIRD-PARTY INTELLECTUAL PROPERTY RIGHTS.
+
+### 6. Limitation of Liability
+
+**6.1. Statutory Carve-Outs (UK & Mandatory Law).** Nothing in this License limits or excludes any liability of a Contributor for:
+
+* (a) death or personal injury caused by negligence;
+
+* (b) fraud or fraudulent misrepresentation; or
+
+* (c) any other liability that cannot lawfully be limited or excluded under applicable law, including mandatory statutory rights under the **Unfair Contract Terms Act 1977** or the **Consumer Rights Act 2015** (including Section 46 where applicable).
+
+**6.2. Exclusion of Damages.** Subject to Section 6.1, no Contributor shall be liable to You under any legal theory, whether in contract, tort (including negligence), breach of statutory duty, or otherwise, for any:
+
+* (a) direct loss or damage of any kind;
+
+* (b) loss of profits, revenue, business, or anticipated savings;
+
+* (c) loss or corruption of data or software;
+
+* (d) business interruption or loss of goodwill; or
+
+* (e) indirect, special, incidental, exemplary, or consequential loss or damage,
+  even if such Contributor has been advised of the possibility of such loss or damage.
+
+**6.3. Fallback Liability Cap.** Subject to Section 6.1, if a court of competent jurisdiction holds that any exclusion in Section 6.2 is unenforceable, each Contributor's total aggregate liability to You for all claims arising out of or in connection with this License or the Covered Module shall not exceed **one hundred pounds sterling (£100)** (or, where applicable law prohibits a cap of £100, the minimum amount permitted by law).
+
+### 7. Regulatory & Export Compliance
+
+**7.1. Export Controls & Cryptography.** You are solely responsible for complying with all applicable export control, sanctions, and cryptography laws (including the UK Strategic Export Control Lists and US Export Administration Regulations) when Distributing or exporting a Covered Module.
+
+**7.2. Regulatory Role.** Making a Covered Module available under this License does not make any Contributor a "manufacturer," "importer," "distributor," "service provider," or "data controller" for Your products, hardware, or hosted services under applicable product security, online safety, or data protection laws (including the UK Product Security and Telecommunications Infrastructure Act 2022, UK Online Safety Act 2023, and UK GDPR).
+
+### 8. General, Exhibits, New Versions & Governing Law
+
+**8.1. Severability (Blue-Pencil Safe).** Each section, subsection, and bulleted sub-clause of this License operates independently. If any court or competent authority decides that any provision (or part of a provision) is unlawful or unenforceable, that provision or part-provision shall be deemed deleted to the minimum extent required, and the remaining provisions shall remain in full force and effect.
+
+**8.2. No Third-Party Beneficiaries.** Save for the direct grants in Section 2.1 and survival rights in Section 4.3, a person who is not a party to this License has no rights under the **Contracts (Rights of Third Parties) Act 1999** to enforce any term of this License.
+
+**8.3. Effect of Exhibits.** Exhibits B, C, and D below have **no legal effect** merely by appearing in the text of this License. An Exhibit applies to a Covered Module **only** if the Initial Developer explicitly invokes and attaches that Exhibit in the Covered Module's root `LICENSE` file, `NOTICE` file, or package manifest.
+
+**8.4. New Versions (License Steward).** `Kenneth Cho, trading as Arcturus (England and Wales), or any successor legal entity to which the Arcturus business is transferred`, is the License Steward. The License Steward may publish revised or new versions of this License from time to time that remain similar in spirit to this Version 1.0 (weak module-level copyleft). Each version will be given a distinguishing version number. Unless a Covered Module explicitly specifies "ArcPL-1.0 only," You may use, modify, and Distribute the Covered Module under the terms of this Version 1.0 or any later version published by the License Steward.
+
+**8.5. Governing Law & Jurisdiction.** This License and any dispute or claim arising out of or in connection with it (including non-contractual disputes or claims) shall be governed by and construed in accordance with the **laws of England and Wales**. The parties submit to the **non-exclusive jurisdiction of the courts of England and Wales**.
+
+## Exhibits & Optional Addenda
+
+*(Note: Per Section 8.3, Exhibits B, C, and D do not apply unless explicitly invoked by the Initial Developer in the repository's root `LICENSE`, `NOTICE`, or manifest.)*
+
+### Exhibit A: Standard Source Code Header
+
+```text
+This Source Code Form is subject to the terms of the Arcturus Public License, v. 1.0.
+If a copy of the ArcPL-1.0 was not distributed with this file, you can obtain one at
+https://kenneth-cho-infosec.github.io/Arcturus-Browser/licenses/ArcPL-1.0.
+```
+
+### Exhibit B: "Incompatible With Secondary Licenses" Notice (Optional Opt-Out)
+
+```text
+This Source Code Form is "Incompatible With Secondary Licenses", as defined by the
+Arcturus Public License, v. 1.0.
+```
+
+### Exhibit C: Runtime & Standard Library Exception (For Cremona)
+
+```text
+ARCTURUS RUNTIME AND STANDARD LIBRARY EXCEPTION (v1.0)
+
+As a special exception to the Arcturus Public License, v. 1.0 (ArcPL-1.0), when you
+compile, transpile, or link your own independent code with this compiler, runtime,
+or standard library (including static linking or bundling into a single executable
+or WebAssembly binary), the resulting compiled or transpiled output is deemed a
+Separate Module and is NOT subject to the copyleft requirements of ArcPL-1.0,
+provided that any Modifications you make to this compiler, runtime, or standard
+library itself are Distributed in full compliance with ArcPL-1.0.
+```
+
+### Exhibit D: AI Model & Weights Addendum (For Starlight, Source-Available)
+
+```text
+ARCTURUS AI MODEL & WEIGHTS ADDENDUM (v1.0)
+
+Attaching this Addendum makes the Covered Module Incompatible With Secondary Licenses
+under Section 3.4 of ArcPL-1.0 and pins the Covered Module to "ArcPL-1.0 only"
+(disabling the later-version option in Section 8.4 unless the Initial Developer
+explicitly re-releases it).
+
+Where this Addendum is explicitly attached to a Covered Module consisting of machine
+learning model weights, parameters, or architecture code:
+
+1. Source Code Form for Models: For the purposes of Section 3, "Source Code Form"
+   of a model Covered Module means the highest-precision model weights/parameters
+   from which the Distributed release was derived (e.g., FP16, BF16, or FP32),
+   together with the architecture code, configuration files, and tokenizer files
+   required to run or fine-tune the model.
+2. Outputs & Inference: Subject to paragraph 3, prompts, RAG context, agent
+   tool-calls, embeddings, and model outputs generated by running the Covered Module
+   are NOT Modifications or derivative works of the Covered Module and are not
+   subject to ArcPL-1.0; provided that nothing in this Addendum grants rights to any
+   output that reproduces a substantial part of third-party copyrighted works or
+   covered source code (whether verbatim or adapted).
+3. No Model Distillation: You may NOT use outputs, logits, embeddings, or synthetic
+   data generated by the Covered Module (nor knowingly supply them to any third
+   party) to train, fine-tune, or distill any other machine learning model, except for
+   fine-tuning or improving the Covered Module itself (or its Modifications) in
+   compliance with ArcPL-1.0. If You breach this paragraph 3, You must immediately
+   stop using and Distributing, and permanently delete, any model trained, fine-tuned,
+   or distilled in breach and any dataset containing the outputs used to do so. This
+   obligation survives termination of this License.
+4. Fine-Tuning, Quantization & Adapters: Modifications to the model weights (including
+   fine-tuned weights, merged checkpoints, quantized weights such as GGUF, AWQ, or
+   FP8, pruned weights, or format-converted weights) are Modifications or Executable
+   Forms of the Covered Module and remain governed by ArcPL-1.0. Independent LoRA or
+   adapter weights stored and Distributed as separate files without merging into the
+   base weights are treated as Separate Modules, unless such adapters materially
+   replace or substitute the underlying base weights.
+5. Database Rights: The grant in Section 2.1(a) expressly includes any UK or EU
+   sui generis Database Rights subsisting in the model weights or accompanying
+   evaluation datasets.
+```

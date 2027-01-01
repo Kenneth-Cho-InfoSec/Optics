@@ -3,7 +3,7 @@
 [![Android CI](https://github.com/Kenneth-Cho-InfoSec/Open100x/actions/workflows/android-ci.yml/badge.svg)](https://github.com/Kenneth-Cho-InfoSec/Open100x/actions/workflows/android-ci.yml)
 ![Platform](https://img.shields.io/badge/platform-Android-green)
 ![Language](https://img.shields.io/badge/language-Kotlin-blue)
-![License](https://img.shields.io/badge/license-MIT-informational)
+![License](https://img.shields.io/badge/license-ArcPL--1.0-informational)
 
 <p align="center">
   <img src="docs/arcturus-optics-icon.png" alt="Arcturus Optics app icon" width="220">
@@ -121,4 +121,4 @@ publish that. Never commit `keystore.properties`, keystores,
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+Licensed under the [Arcturus Public License v1.0](LICENSE) (`ArcPL-1.0`).
